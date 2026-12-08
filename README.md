@@ -2,7 +2,7 @@
 
 Analyse des médicaments remboursés en pharmacie de ville en France entre 2024 et 2025, à partir des données ouvertes de l'Assurance Maladie (Open Medic), avec un focus sur la région Centre-Val de Loire.
 
-**Auteure :** Fatima-Zahra FRINDOU
+**Auteure :** Fatima-Zahra F.
 
 ---
 
