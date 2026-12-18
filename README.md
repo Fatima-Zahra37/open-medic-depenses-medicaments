@@ -90,7 +90,7 @@ Python (Pandas, NumPy, Matplotlib) · SQL (DuckDB) · Power BI · Git / GitHub �
 
 ## Structure du projet
 ```
-Projet-open-medic/
+open-medic-depenses-medicaments/
 ├── data/
 │   ├── raw/        ← fichiers bruts (non publiés, voir data/README.md)
 │   └── clean/      ← tableaux résumés exportés pour Power BI
@@ -115,3 +115,6 @@ Projet-open-medic/
 
 ## Source
 [Open Medic : base complète sur les dépenses de médicaments interrégimes](https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes), Assurance Maladie, data.gouv.fr, licence ouverte (Etalab).
+
+## Auteure
+**Fatima-Zahra F.**, Data Analyst · [Mon profil GitHub](https://github.com/Fatima-Zahra37)
